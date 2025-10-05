@@ -1,0 +1,85 @@
+/* Container Styling */
+.tab3-container {
+    width: 90%; /* Changed to a percentage for better responsiveness */
+    max-width: 700px; /* Maximum width for larger screens */
+    margin: 20px auto; /* Centered margin for better spacing */
+    background-color: #8aa1bb; /* Changed to light grey */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Title Styling */
+.tab3-container h2 {
+    font-size: 24px; /* Increased font size for better readability */
+    color: black; /* Set font color to black */
+    font-weight: bold; /* Keep font weight bold */
+}
+
+/* Editor Container */
+.editor-container {
+    margin-top: 10px;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    background-color: rgb(225, 225, 225);
+}
+
+/* ReactQuill Editor */
+.ql-toolbar {
+    background: #f5f5f5;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.ql-container {
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    font-size: 16px;
+}
+
+.ql-editor {
+    min-height: 150px;
+    color: black; /* Set font color to black */
+}
+
+/* Number Input Container */
+.number-container {
+    margin-top: 15px;
+    padding: 10px;
+}
+
+.number-label {
+    font-size: 14px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+    color: black; /* Set font color to black */
+}
+
+/* Number Input Styling */
+.number-container input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    color: black; /* Set font color to black */
+}
+
+/* Remove spinner controls for number input */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .tab3-container {
+        margin: 10px; /* Reduced margin for smaller screens */
+    }
+
+    .tab3-container h2 {
+        font-size: 20px; /* Smaller title font size for better fit */
+    }
+}

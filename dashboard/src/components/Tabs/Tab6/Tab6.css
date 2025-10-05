@@ -1,0 +1,45 @@
+.tab6-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.column {
+    flex: 1;
+    margin: 10px;
+}
+
+.part {
+    margin-bottom: 20px;
+}
+
+.box {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.details {
+    margin-top: 10px;
+}
+
+.expanded {
+    background-color: #f9f9f9;
+}
+
+.collapsed {
+    background-color: #fff;
+}
+
+/* Style for the edit icon */
+.header svg {
+    margin-right: 8px;
+    cursor: pointer;
+}

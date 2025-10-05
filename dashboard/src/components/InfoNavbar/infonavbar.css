@@ -1,0 +1,61 @@
+.infonavbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+background: #6B7280; /* Updated to lighter gray for better visibility */
+
+
+  color: white;
+  padding: 5px 12px; /* Reduced padding */
+  border-radius: 0px; /* Slightly smaller radius */
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15); /* Softer shadow */
+}
+
+/* Left Section */
+.infonavbar-left {
+  display: flex;
+  align-items: center;
+}
+
+.profile-image {
+  width: 40px; /* Smaller profile image */
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px; /* Reduced spacing */
+}
+
+.infonavbar-name {
+  font-size: 16px; /* Slightly smaller font */
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+
+.infonavbar-info {
+  font-size: 13px;
+  opacity: 0.8;
+  white-space: nowrap;
+}
+
+/* Right Section */
+.infonavbar-right {
+  display: flex;
+  gap: 6px; /* Reduced spacing */
+}
+
+.infonavbar-button {
+  background: #0077b6; /* Updated to a vibrant blue for better visibility */
+
+  color: white;
+  border: none;
+  padding: 6px 10px; /* Reduced button padding */
+  border-radius: 4px; /* More compact */
+  font-size: 13px; /* Slightly smaller text */
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.infonavbar-button:hover {
+  background: #0056b3; /* Updated to a darker blue for hover effect */
+
+  transform: scale(1.04);
+}

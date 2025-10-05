@@ -1,0 +1,69 @@
+/* Tab Navbar */
+.tabnavbar {
+    width: 100%;
+    background: rgba(75, 85, 99, 0.5); /* Updated to a faint gray */
+    padding: 8px 0; /* Increased padding for better touch targets */
+    display: flex;
+    justify-content: center; /* Centered alignment for better responsiveness */
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    overflow-x: auto; /* Enable horizontal scrolling */
+}
+
+.tabnavbar-links {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    overflow-x: auto; /* Enable horizontal scrolling */
+    white-space: nowrap;
+    padding: 0 5px; /* Slightly reduced horizontal padding */
+    scrollbar-width: none; /* Hide scrollbar */
+}
+
+.tabnavbar-links::-webkit-scrollbar {
+    display: none; /* Hide scrollbar for Webkit browsers */
+}
+
+.tabnavbar-links a {
+    flex-grow: 1; /* Distribute evenly */
+    text-align: center;
+    padding: 10px 16px; /* Increased tab padding for better touch targets */
+    color: #FFFFFF; /* Updated to white for better visibility */
+    background: rgba(255, 255, 255, 0.1); /* Faint background color for tabs */
+    text-decoration: none;
+    font-size: 14px; /* Slightly smaller font */
+    font-weight: 500;
+    border-radius: 6px;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+}
+
+/* Vertical Break Line */
+.tabnavbar-links a:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 20%;
+    height: 60%;
+    width: 1.5px;
+    background: rgba(255, 255, 255, 0.4); /* Semi-transparent white */
+}
+
+/* Hover Effect */
+.tabnavbar-links a:hover {
+    background: rgba(255, 255, 255, 0.2); /* Transparent White */
+    transform: scale(1.03); /* Slight Zoom */
+}
+
+/* Active Tab Effect */
+.tabnavbar-links a.active {
+    background: #E85D04; /* Deep Orange */
+    box-shadow: 0 3px 8px rgba(232, 93, 4, 0.3); /* Glow Effect */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .tabnavbar {
+        flex-direction: row; /* Keep tabs in a row on small screens */
+    }
+}

@@ -1,0 +1,44 @@
+.table-container {
+  width: 80%;
+  margin: 20px auto;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 10px;
+  color: #989696;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+th {
+  background-color: #929292; /* Change to a lighter green */
+  color: white; /* Set header text color to white */
+}
+
+td {
+  color: white; /* Set table data text color to white */
+}
+
+
+tr:nth-child(even) {
+  background-color: #E8F5E9; /* Change to a lighter background */
+}
+
+tr:hover {
+  background-color: #91be92; /* Change to a lighter hover color */
+}
+
+
+tr:hover {
+  background-color: #3b3f3c; /* Change to a lighter hover color */
+}

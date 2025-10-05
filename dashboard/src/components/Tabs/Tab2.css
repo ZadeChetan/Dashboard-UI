@@ -1,0 +1,49 @@
+.date-time-picker-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+}
+
+.date-time-picker-container > * {
+    margin: 10px 0; /* Consistent spacing between components */
+    width: 90%; /* Changed to a percentage for better responsiveness */
+    max-width: 300px; /* Maximum width for larger screens */
+    color: black; /* Set font color to black */
+}
+
+.title {
+    font-size: 24px; /* Title font size */
+    color: black; /* Set font color to black */
+}
+
+.MuiTextField-root {
+    width: 100%; /* Full width for text fields */
+    background-color: #f9f9f9; /* Light grey background for text fields */
+    border-radius: 4px; /* Rounded corners */
+    color: black; /* Set font color to black */
+}
+
+.MuiButton-root {
+    background-color: #007bff; /* Bootstrap primary color */
+    color: white; /* White text */
+}
+
+.MuiButton-root:hover {
+    background-color: #0056b3; /* Darker shade on hover */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .date-time-picker-container {
+        margin: 10px; /* Reduce margin on smaller screens */
+    }
+
+    .date-time-picker-container > * {
+        width: 100%; /* Full width for components on smaller screens */
+    }
+
+    .title {
+        font-size: 20px; /* Smaller title font size for better fit */
+    }
+}

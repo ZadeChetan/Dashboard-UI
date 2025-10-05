@@ -1,0 +1,10 @@
+/* Basic styles for DateTimePicker components */
+.date-time-picker-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.date-time-picker {
+    margin: 8px 0;
+}

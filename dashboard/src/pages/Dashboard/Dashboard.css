@@ -1,0 +1,80 @@
+/* General Styling */
+body, html {
+  font-family: "Poppins", sans-serif;
+  background: #d5d8df; /* Slightly dark background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* Prevents horizontal scrolling */
+  box-sizing: border-box;
+}
+
+/* Grid Layout */
+.grid-container {
+  display: grid;
+  gap: 20px; /* Increased gap for better spacing */
+  width: 95%;
+  max-width: 1400px; /* Prevents extra-wide grid */
+  padding: 20px;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: auto;
+  justify-content: center;
+}
+
+/* Component Styling */
+.component {
+  background: #b0bbc6; /* Light gray */
+  border-radius: 12px;
+  padding: 20px; /* Increased padding */
+  text-align: center;
+  font-size: 18px; /* Larger font size */
+  color: #333; /* Dark text for better visibility */
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  min-height: 140px; /* Increased height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hover Effect */
+.component:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Larger Components */
+.large {
+  grid-column: span 2;
+  min-height: 180px; /* Increased height */
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .component {
+    min-height: 120px;
+  }
+  .large {
+    min-height: 160px;
+  }
+}
+
+@media (max-width: 768px) {
+  .grid-container {
+    grid-template-columns: 1fr; /* Stack components vertically */
+  }
+  .component {
+    font-size: 16px;
+    min-height: 100px;
+  }
+  .large {
+    min-height: 140px;
+  }
+}

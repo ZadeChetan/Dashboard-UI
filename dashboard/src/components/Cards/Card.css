@@ -1,0 +1,98 @@
+/* Card Container */
+.card-container {
+    background: linear-gradient(to bottom right, #ffffff, #e0f2ff); /* White-Blue Gradient */
+    padding: 15px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-in-out;
+    width: 300px;
+    text-align: center;
+    cursor: pointer;
+    border: 1px solid #e0f2ff;
+}
+
+/* Hover Effect */
+.card-container:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Card Header */
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px 0;
+    cursor: pointer;
+    border-bottom: 1px solid #dbeafe;
+}
+
+/* Icon */
+.card-icon {
+    font-size: 2.5rem;
+    color: #007bff; /* Blue Icon */
+}
+
+/* Title */
+.card-title {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #1e3a8a; /* Dark Blue Title */
+}
+
+/* Arrow Animation */
+.arrow {
+    font-size: 1.2rem;
+    color: #007bff;
+    transition: transform 0.3s ease;
+}
+
+.rotate {
+    transform: rotate(180deg);
+}
+
+/* Card Content */
+.card-content {
+    width: 100%;
+    overflow: hidden;
+    max-height: 500px; /* Smooth Expand */
+    transition: max-height 0.3s ease-in-out;
+    padding: 10px 20px;
+}
+
+/* Card Stats */
+.card-stats {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.card-stat-item {
+    font-size: 1rem;
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 12px;
+    border-radius: 6px;
+    background: rgba(224, 242, 255, 0.8); /* Light blue background */
+    margin-bottom: 6px;
+}
+
+.card-stat-item:last-child {
+    margin-bottom: 0;
+}
+
+/* Labels */
+.stat-label {
+    font-weight: bold;
+    color: #1e40af; /* Dark Blue */
+}
+
+.stat-value {
+    color: #0c4a6e; /* Deep Blue */
+    font-weight: 500;
+}

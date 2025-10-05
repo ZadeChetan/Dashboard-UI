@@ -1,0 +1,32 @@
+/* Container */
+.analytics-container {
+    text-align: center;
+    padding: 20px;
+    background-color: #f8f9fa;
+}
+
+/* Tabs */
+
+
+/* Tables */
+.analytics-table {
+    width: 80%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+.analytics-table th, .analytics-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.analytics-table th {
+    background: #007bff;
+    color: white;
+}
+
+.analytics-table tr:nth-child(even) {
+    background: #f2f2f2;
+}

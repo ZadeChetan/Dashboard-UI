@@ -1,0 +1,14 @@
+.date-time-picker-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* Adjust the spacing as needed */
+  color: black; /* Set font color to black */
+  font-weight: bold; /* Set font weight to bold */
+
+}
+
+.year, .hours, .clock {
+  color: black; /* Set font color to black for year, hours, and clock */
+  font-weight: bold; /* Set font weight to bold for year, hours, and clock */
+
+}

@@ -1,0 +1,28 @@
+.tab-container {
+    display: flex;
+    flex-wrap: nowrap; /* Prevent vertical expansion */
+    overflow-x: auto; /* Enable horizontal scrolling */
+    height: 50px; /* Fixed height to prevent expansion */
+    width: 100%; /* Full width for the tab container */
+}
+
+
+.tab {
+    flex: 0 0 auto; /* Prevent tabs from expanding and allow scrolling */
+
+    margin-right: 10px; /* Space between tabs */
+    padding: 10px; /* Padding for each tab */
+    cursor: pointer; /* Change cursor to pointer on hover */
+}
+
+/* Additional styles for active tab */
+.tab.active {
+    background-color: #007bff; /* Active tab color */
+    color: rgb(250, 220, 220); /* Text color for active tab */
+}
+
+/* Styles for inactive tabs */
+.tab.inactive {
+    background-color: #f1f1f1; /* Inactive tab color */
+    color: black; /* Text color for inactive tab */
+}
